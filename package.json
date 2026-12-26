@@ -1,0 +1,36 @@
+{
+  "name": "zeldris-bot406",
+  "version": "1.0.0",
+  "description": "Zeldris WhatsApp Base Bot Using zapo-js Multi Device",
+  "main": "index.js",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "zapo-js",
+    "zeldris",
+    "multi-device"
+  ],
+  "author": "@bayulucent_",
+  "license": "MIT",
+  "dependencies": {
+    "@zapo-js/native": "^0.1.0",
+    "@zapo-js/store-sqlite": "^1.5.0",
+    "axios": "^1.23.0",
+    "chalk": "^6.0.1",
+    "file-type": "^22.4.0",
+    "fluent-ffmpeg": "^2.1.3",
+    "human-readable": "^0.2.1",
+    "jimp": "^1.6.1",
+    "moment-timezone": "^0.6.6",
+    "node-webpmux": "^3.2.1",
+    "qrcode-terminal": "^0.12.0",
+    "zapo-js": "^1.14.0"
+  }
+}
