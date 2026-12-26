@@ -223,7 +223,7 @@ case "ig": {
 
 **Langkah-langkah:**
 ```bash
-git clone <url-repo-anda>
+git clone https://github.com/BAY406/Zeldris-bot406
 cd Zeldris-bot406
 npm install
 npm start
@@ -245,7 +245,7 @@ node -v
 *(Pastikan `node -v` minimal `v22.13.0`. Jika repository Termux Anda memakai versi Node lama, gunakan `proot-distro` Ubuntu di bawah ini).*
 
 ```bash
-git clone <url-repo-anda>
+git clone https://github.com/BAY406/Zeldris-bot406
 cd Zeldris-bot406
 npm install
 npm start
@@ -260,7 +260,7 @@ proot-distro login ubuntu
 apt update && apt install -y curl git ffmpeg webp
 curl -fsSL https://deb.nodesource.com/setup_22.x | bash -
 apt install -y nodejs
-git clone <url-repo-anda> && cd Zeldris-bot406 && npm install && npm start
+git clone https://github.com/BAY406/Zeldris-bot406 && cd Zeldris-bot406 && npm install && npm start
 ```
 
 ---
@@ -278,7 +278,7 @@ node -v
 
 **2. Clone & Install Bot:**
 ```bash
-git clone <url-repo-anda>
+git clone https://github.com/BAY406/Zeldris-bot406
 cd Zeldris-bot406
 npm install --omit=dev
 ```
@@ -511,7 +511,7 @@ case "whoami": {
 **Requirements:** Node.js `>= 22.13.0` and `ffmpeg` (for `.s` / `.sgif` stickers).
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/BAY406/Zeldris-bot406
 cd Zeldris-bot406
 npm install
 npm start
@@ -527,7 +527,7 @@ Install **Termux** from F-Droid or GitHub Releases:
 pkg update && pkg upgrade -y
 pkg install -y nodejs git ffmpeg libwebp
 node -v   # Ensure >= v22.13.0
-git clone <your-repo-url>
+git clone https://github.com/BAY406/Zeldris-bot406
 cd Zeldris-bot406
 npm install
 npm start
@@ -540,7 +540,7 @@ proot-distro login ubuntu
 apt update && apt install -y curl git ffmpeg webp
 curl -fsSL https://deb.nodesource.com/setup_22.x | bash -
 apt install -y nodejs
-git clone <your-repo-url> && cd Zeldris-bot406 && npm install && npm start
+git clone https://github.com/BAY406/Zeldris-bot406 && cd Zeldris-bot406 && npm install && npm start
 ```
 
 ---
@@ -552,7 +552,7 @@ sudo apt install -y curl git ffmpeg webp
 curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash -
 sudo apt install -y nodejs
 
-git clone <your-repo-url>
+git clone https://github.com/BAY406/Zeldris-bot406
 cd Zeldris-bot406
 npm install --omit=dev
 
